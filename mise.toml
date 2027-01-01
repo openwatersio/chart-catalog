@@ -5,7 +5,7 @@ yq = "4"
 jq = "1.8"
 # Pinned: tile57 sets the tile schema, so an unannounced upgrade would change the format
 # of every archive a bake produces.
-"ubi:openwatersio/tile57" = "0.3.0"
+"github:openwatersio/tile57" = "0.3.0"
 rclone = "1"
 uv = "latest"        # validation runs check-jsonschema through uvx
 shellcheck = "0.11"  # lint only
